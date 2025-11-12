@@ -1,0 +1,11 @@
+Student_ID,Student_Name,Date_of_Birth,Phone_Number,Graduation_Date,Interests
+S1,Alice Johnson,2000-05-14,123-456-7890,2025-06-01,"Computer Science, Mathematics"
+S2,Bob Smith,1999-03-22,234-567-8901,2024-12-15,"Physics,Chemistry"
+S3,Cathy Brown,2001-07-08,345-678-9012,2026-05-20,"Biology,History"
+S4,David Wilson,2000-11-11,456-789-0123,2025-06-30,"Mathematics,Economics"
+S5,Eva White,2002-02-02,567-890-1234,2026-11-10,"Art,Design"
+S6,Frank Miller,2000-09-17,678-901-2345,2024-10-05,"Music,Theater"
+S7,Grace Davis,2001-05-25,789-012-3456,2025-04-25,"Computer Science,Physics"
+S8,Hank Martin,2000-12-30,890-123-4567,2024-12-20,"Chemistry,Biology"
+S9,Ivy Moore,2001-10-10,901-234-5678,2025-08-15,"History,Political Science"
+S10,Jack Taylor,2002-01-01,012-345-6789,2026-03-25,"Engineering, Mathematics"
